@@ -1,11 +1,8 @@
-
-<img src="image/Blue High-Tech RTL Designer Banner.png">
-
-
-
-
-
-
+<p align="center">
+  <img src="image/Blue%20High-Tech%20RTL%20Designer%20Banner.png"
+       width="100%"
+       alt="Abhinav K - VLSI RTL Designer Banner"/>
+</p>
 <h1 align="center">Hi 👋, I'm Abhinav K</h1>
 
 [![Resume](https://img.shields.io/badge/Resume-%239146FF.svg?logo=read-the-docs&logoColor=white)](https://drive.google.com/file/d/1K_gCoJGCwiLMNvKf3Bs0hSXpf6SajAg8/view?usp=sharing) [![Gmail](https://img.shields.io/badge/Gmail-%23FF4500.svg?logo=Gmail&logoColor=white)](mailto:abhinan,mk@gmail.com) [![Whatsapp](https://img.shields.io/badge/-WhatsApp-green?logo=WhatsApp&logoColor=white)](https://wa.me/+918136892003) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhinav-k-3110a1315)
